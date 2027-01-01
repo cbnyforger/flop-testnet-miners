@@ -3716,10 +3716,10 @@
       "endpoint": "https://flop-mining-8.thefmdev.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
-      "recommendedEscrowFlop": 1,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "minEscrowFlop": 8.5,
+      "recommendedEscrowFlop": 8.5,
+      "maxTurns": 40,
+      "maxDurationSeconds": 3600
     },
     {
       "name": "nodekeel-01",
@@ -6053,7 +6053,7 @@
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 4,
       "recommendedEscrowFlop": 4,
-      "maxTurns": 40,
+      "maxTurns": 20,
       "maxDurationSeconds": 3600
     },
     {
