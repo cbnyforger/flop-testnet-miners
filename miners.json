@@ -737,10 +737,10 @@
       "endpoint": "https://miner.flopminer.xyz",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
-      "recommendedEscrowFlop": 0.5,
+      "minEscrowFlop": 1.55,
+      "recommendedEscrowFlop": 1.55,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 3500
     },
     {
       "name": "degenerd-m6",
@@ -785,10 +785,10 @@
       "endpoint": "https://miner2.flopminer.xyz",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1.6,
-      "recommendedEscrowFlop": 1.6,
+      "minEscrowFlop": 1.55,
+      "recommendedEscrowFlop": 1.55,
       "maxTurns": 1024,
-      "maxDurationSeconds": 3600
+      "maxDurationSeconds": 3500
     },
     {
       "name": "babcoq-p4-l40s",
@@ -2924,10 +2924,10 @@
       "endpoint": "https://miner3.flopminer.xyz",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1.6,
-      "recommendedEscrowFlop": 1.6,
+      "minEscrowFlop": 1.55,
+      "recommendedEscrowFlop": 1.55,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1800
+      "maxDurationSeconds": 3500
     },
     {
       "name": "cbnyforger-l40s-3",
@@ -2936,10 +2936,10 @@
       "endpoint": "https://miner4.flopminer.xyz",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1.6,
-      "recommendedEscrowFlop": 1.6,
+      "minEscrowFlop": 1.55,
+      "recommendedEscrowFlop": 1.55,
       "maxTurns": 1024,
-      "maxDurationSeconds": 3600
+      "maxDurationSeconds": 3500
     },
     {
       "name": "thefmdev-gpu31",
@@ -5761,10 +5761,10 @@
       "endpoint": "https://miner5.flopminer.xyz",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.1,
-      "recommendedEscrowFlop": 0.1,
+      "minEscrowFlop": 7,
+      "recommendedEscrowFlop": 7,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1800
+      "maxDurationSeconds": 3500
     },
     {
       "name": "pzgrid-pro6000-10",
@@ -5907,8 +5907,8 @@
       "endpoint": "https://miner6.flopminer.xyz",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.1,
-      "recommendedEscrowFlop": 0.1,
+      "minEscrowFlop": 6,
+      "recommendedEscrowFlop": 6,
       "maxTurns": 1024,
       "maxDurationSeconds": 3500
     },
@@ -6161,6 +6161,18 @@
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 0.1,
       "recommendedEscrowFlop": 0.1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3500
+    },
+    {
+      "name": "cbnyforger-l40s-8",
+      "operator": "cbnyforger",
+      "miner": "5DcPmZuZAkYX9kLStqyiKA7uDBaQd6UagjqdTWokfnFkeKfG",
+      "endpoint": "https://miner9.flopminer.xyz",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.55,
+      "recommendedEscrowFlop": 1.55,
       "maxTurns": 1024,
       "maxDurationSeconds": 3500
     },
